@@ -68,5 +68,11 @@ button:focus-visible {
 } */
 h1{
   text-align: center;
-  color: red;
+  color: black;
+}
+.body{
+  padding-top: 50px;
+  text-align: center;
+  background-color: gray;
+  border-radius: 15px;
 }
